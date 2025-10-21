@@ -32,10 +32,6 @@ export const Hero = () => {
         </div>
       </div>
 
-      {/* Computer Model */}
-      <div className="relative w-full h-full mt-10">
-        <ComputersCanvas />
-      </div>
 
       {/* Scroll to about section */}
       <div className="absolute xs:bottom-10 bottom-32 w-full flex justify-center items-center">

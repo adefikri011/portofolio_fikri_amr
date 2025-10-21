@@ -15,7 +15,7 @@ const Footer = () => {
     >
       <div className="w-full flex justify-between items-center max-w-7xl mx-auto">
         <p className="text-white text-md font-bold flex">
-          &copy; Ade Fikri {new Date().getFullYear()}. Hak cipta dilindungi.
+          &copy; Ade Fikri {new Date().getFullYear()}. Hak cipta dilindungii.
         </p>
 
         {/* Nav Links (Desktop) */}

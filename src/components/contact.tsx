@@ -18,7 +18,7 @@ export const Contact = () => {
           className="flex-[0.75] bg-black-100 p-8 rounded-2xl"
         >
           {/* Title */}
-          <p className={styles.sectionSubText}>Hubungi kami</p>
+          <p className={styles.sectionSubText}>Hubungi saya</p>
           <h3 className={styles.sectionHeadText}>Kontak.</h3>
 
           {/* Contact Info */}

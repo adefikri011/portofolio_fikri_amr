@@ -3,7 +3,6 @@ import { BrowserRouter } from "react-router-dom";
 import {
   About,
   Contact,
-  Experience,
   Feedbacks,
   Hero,
   Navbar,
@@ -11,6 +10,7 @@ import {
   Works,
   StarsCanvas,
 } from "./components";
+import ExperienceAndOrganization from "./components/experience";
 import Banner from "./components/banner";
 import Footer from "./components/footer";
 
@@ -27,7 +27,10 @@ const App = () => {
           <Hero />
         </div>
         <About />
-        <Experience />
+        <div id="work"> {/* Wrap both components in one section */}
+          <ExperienceAndOrganization.Experience />
+          <ExperienceAndOrganization.Organization />
+        </div>
         <Tech />
         <Works />
         <Feedbacks />

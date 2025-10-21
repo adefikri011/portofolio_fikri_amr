@@ -163,35 +163,47 @@ export const EXPERIENCES = [
 
 export const ORGANIZATIONS = [
   {
-    name: "OSIS SMKN 1 Kawali",
-    role: "Anggota Sie Teknologi Informasi",
+    name: "SMK Negeri 1 Kawali",
+    role: "Pengembang Website PKL",
     icon: osis,
     iconBg: "#E6DEDD",
-    date: "2023 - Sekarang",
+    date: "2025 - Sekarang",
     points: [
-      "Bertanggung jawab dalam pengelolaan sistem informasi kegiatan sekolah.",
-      "Membantu membuat desain publikasi acara OSIS menggunakan Canva dan Figma.",
-      "Berkoordinasi dengan tim lain untuk menyebarkan informasi melalui media sosial sekolah.",
+      "Bertanggung jawab dalam pengembangan dan pengelolaan website PKL SMK Negeri 1 Kawali.",
+      "Bekerja sama dengan tim sekolah untuk memastikan website berjalan dengan baik dan informatif.",
+      "Mengimplementasikan kemampuan web development serta meningkatkan tampilan dan fungsionalitas website.",
     ],
   },
   {
-    name: "Pramuka SMKN 1 Kawali",
-    role: "Anggota Aktif",
+    name: "SMP T Manahijul Huda",
+    role: "Ekstrakurikuler Futsal",
     icon: osis,
     iconBg: "#FEEBE7",
-    date: "2023 - Sekarang",
+    date: "Juli 2021 - Oktober 2021",
     points: [
-      "Berpartisipasi aktif dalam kegiatan latihan dan perkemahan.",
-      "Mempelajari kepemimpinan, kedisiplinan, dan kerja sama tim.",
+      "Mengikuti latihan dan pertandingan futsal sekolah selama 4 bulan.",
+      "Belajar kerja sama tim serta meningkatkan kemampuan fisik dan strategi permainan.",
+    ],
+  },
+  {
+    name: "SMP T Manahijul Huda",
+    role: "Ekstrakurikuler Silat",
+    icon: osis,
+    iconBg: "#E6DEDD",
+    date: "Februari 2020 - Mei 2020",
+    points: [
+      "Mengikuti latihan bela diri silat selama 4 bulan.",
+      "Meningkatkan disiplin, ketahanan fisik, serta kemampuan bela diri.",
     ],
   },
 ];
+
 
 // Testimonials
 export const TESTIMONIALS = [
   {
     testimonial:
-      "Saya memiliki pemahaman yang kuat dalam pengembangan web menggunakan HTML, CSS, dan PHP. Saya dapat membuat website yang responsif dan interaktif.",
+      "Pemula dalam pengemmbangan web dengan HTML , CSS dan PHP . Mampu membuat website sederhana yang responsif dan interaktifz",
     name: "Web Development",
     designation: "Skill",
     company: "Frontend & Backend",
@@ -199,7 +211,7 @@ export const TESTIMONIALS = [
   },
   {
     testimonial:
-      "Saya menguasai framework Laravel untuk membangun aplikasi web yang kompleks dengan arsitektur MVC. Mampu membuat fitur CRUD dan autentikasi.",
+      "Memiliki dasar dalam penggunaan Laravel untuk membangun aplikasi web dengan arsitektur MVC. Mampu membuat fitur CRUD, autentikasi, dan mengelola data secara efisien. ",
     name: "Laravel",
     designation: "Framework",
     company: "PHP",
@@ -207,7 +219,7 @@ export const TESTIMONIALS = [
   },
   {
     testimonial:
-      "Saya bisa menggunakan Figma untuk membuat desain UI/UX yang menarik dan user-friendly. Memahami prinsip desain dan layout yang baik.",
+      "Mampu menggunakan Figma untuk membuat desain UI/UX sederhana yang menarik dan mudah digunakan, serta memahami dasar prinsip desain dan tata letak. ",
     name: "UI Design",
     designation: "Design",
     company: "Figma",

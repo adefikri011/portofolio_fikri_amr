@@ -54,7 +54,9 @@ export const About = () => {
           variants={fadeIn(undefined, undefined, 0.1, 1)}
           className="empty-4 text-secondary text-[17px] max-w-3xl leading-[30px]"
         >
-          Saya adalah seorang pengembang web yang berkomitmen untuk menghadirkan solusi digital inovatif melalui perpaduan antara logika pemrograman dan desain yang fungsional. Berpengalaman dalam pengembangan Front-End maupun Back-End, saya memiliki kemampuan untuk merancang, membangun, dan mengelola proyek berbasis web secara efisien dan terstruktur. Dengan ketelitian, kemampuan analisis yang kuat, serta semangat tinggi untuk terus belajar dan beradaptasi dengan perkembangan teknologi, saya berfokus pada penciptaan produk digital yang tidak hanya memenuhi kebutuhan pengguna, tetapi juga memberikan nilai tambah dan dampak positif bagi organisasi.
+          Saya adalah individu yang memiliki semangat tinggi dalam dunia teknologi dan pengembangan website. Terampil dalam membangun serta mengelola proyek berbasis web, dengan kemampuan di bidang Front-End maupun Back-End Development.
+          Saya mampu bekerja sama dalam tim dan mudah beradaptasi, . Tujuan saya adalah terus belajar, mengembangkan potensi diri, serta menciptakan solusi digital yang inovatif dan bermanfaat.
+
         </motion.p>
 
         {/* Service Card */}
